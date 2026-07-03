@@ -1,0 +1,6 @@
+{
+  "name": "Farm Products UI",
+  "description": "A modern, clean UI design inspired by a vintage farm illustration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
